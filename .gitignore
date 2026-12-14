@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.env
+.env.*
+.venv/
+training_state/
+*.hdf5
+*.h5
+*.mp4
+*.pth
+*.pt
+*.safetensors

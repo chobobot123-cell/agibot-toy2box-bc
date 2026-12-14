@@ -1,0 +1,18 @@
+{
+  "baseline": {
+    "mean_percent": 27,
+    "sample_sd_pp": 0.0,
+    "training_seeds": [
+      101,
+      111
+    ]
+  },
+  "short_demo": {
+    "mean_percent": 41.5,
+    "sample_sd_pp": 7.7781745930520225,
+    "training_seeds": [
+      101,
+      111
+    ]
+  }
+}

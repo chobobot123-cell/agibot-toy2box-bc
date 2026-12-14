@@ -1,0 +1,5 @@
+condition,training_seed,evaluation_seed,successes,rollouts,rate_percent
+baseline,101,42,27,100,27
+baseline,111,42,27,100,27
+short_demo,101,42,36,100,36
+short_demo,111,42,47,100,47
